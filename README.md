@@ -1,4 +1,4 @@
-This repository is there to store the combined lecture notes of all the lectures. We are using markdown to write the lecture notes.
+**This repository is there to store the combined lecture notes of all the lectures. We are using markdown to write the lecture notes.
 
 To render math in the notes, use https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima
 
@@ -16,6 +16,6 @@ Use Italics minimally (hard to detect). Use bold and headings instead.
 Don't use H1
 Use the following syntax for H2 instead of the usual # heading 2
 Heading 2
----------
+---------**
 
 content
